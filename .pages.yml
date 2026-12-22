@@ -1,0 +1,9 @@
+content:
+  - name: accueil
+    label: Accueil
+    type: file
+    path: content.json
+    format: json
+    fields:
+      - { name: titre, label: Titre, type: string }
+      - { name: texte, label: Texte, type: text }

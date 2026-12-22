@@ -1,0 +1,10 @@
+<!doctype html>
+<meta charset="utf-8">
+<h1 id="titre"></h1>
+<p id="texte"></p>
+<script>
+  fetch("content.json").then(r => r.json()).then(d => {
+    document.getElementById("titre").textContent = d.titre;
+    document.getElementById("texte").textContent = d.texte;
+  });
+</script>
